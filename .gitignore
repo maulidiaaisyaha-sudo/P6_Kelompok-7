@@ -1,0 +1,7 @@
+.env
+.env.supabase
+
+sql/supabase_import.sql
+
+.vscode/
+.vercel/
